@@ -139,6 +139,16 @@ const Start = {
     this.neuigkeiten();
     this.status();
     setInterval(() => this.status(), 20000);
+    setInterval(() => this.nachladen(), 5 * 60000);
+  },
+
+  // Neuigkeiten auch bei offenem Launcher aktuell halten. Bei Fehler bleibt der alte Stand stehen.
+  async nachladen() {
+    let neu;
+    try { neu = await Bruecke.rufen('info'); } catch (e) { return; }
+    const alt = JSON.stringify(this.info && this.info.neuigkeiten);
+    this.info = neu;
+    if (JSON.stringify(neu && neu.neuigkeiten) !== alt) this.neuigkeiten();
   },
 
   neuigkeiten() {

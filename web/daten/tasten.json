@@ -35,10 +35,22 @@
      "standard": "E"
     },
     {
+     "ressource": "rp-charakterinfo",
+     "befehl": "+rp_charakterinfo",
+     "name": "Charakterinfo öffnen",
+     "standard": "M"
+    },
+    {
      "ressource": "qbx_smallresources",
      "befehl": "+rp_crouch",
      "name": "Ducken",
      "standard": "RCONTROL"
+    },
+    {
+     "ressource": "rp-steuersperre",
+     "befehl": "rp_steuersperre_alt",
+     "name": "Fenster offen: Figur frei / sperren",
+     "standard": "LMENU"
     },
     {
      "ressource": "rp-polizei",
@@ -293,6 +305,12 @@
      "standard": "E"
     },
     {
+     "ressource": "rp-drohne",
+     "befehl": "+rp_drohne_verbinden",
+     "name": "Polizei-Drohne wieder steuern",
+     "standard": "F9"
+    },
+    {
      "ressource": "rp-polizei",
      "befehl": "+rp_polizei_radar",
      "name": "Radar an/aus",
@@ -348,6 +366,12 @@
      "befehl": "+closeBinoculars",
      "name": "Fernglas weglegen",
      "standard": "BACK"
+    },
+    {
+     "ressource": "rp-hund",
+     "befehl": "hund",
+     "name": "Hund: Menü",
+     "standard": "NULL"
     },
     {
      "ressource": "rp-npcgespraeche",

@@ -18,9 +18,9 @@ namespace KlaudeRP
     /// <summary>Feste Adressen. Entwickler können sie mit daten\entwickler.json überschreiben (z. B. lokaler Testserver).</summary>
     internal static class Einstellungen
     {
-        public const string StandardDatenUrl = "http://159.195.131.197:30120/rp-launcher";
-        public const string StandardServer = "159.195.131.197:30120";
-        public const string StandardTeamspeak = "159.195.131.197";
+        public const string StandardDatenUrl = "http://klaude-roleplay.de:30120/rp-launcher";
+        public const string StandardServer = "klaude-roleplay.de:30120";
+        public const string StandardTeamspeak = "ts.klaude-roleplay.de";
         public const int StandardTeamspeakPort = 9987;
 
         public static readonly string DatenUrl;

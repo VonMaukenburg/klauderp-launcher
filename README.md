@@ -26,7 +26,7 @@ Der Launcher braucht keine Admin-Rechte und installiert sich nach `%LOCALAPPDATA
 | --- | --- |
 | Programm (C#, .NET Framework 4.8, WinForms + WebView2) | `programm/` (`Aktionen.cs` enthält alle Aktionen am PC) |
 | Oberfläche (HTML/CSS/JS, Schriften und Bilder lokal) | `web/` |
-| Bauen, Signieren, Hilfsskripte | `bauen.py`, `cache-liste.py`, `tasten-liste.py`, `symbol-erzeugen.py` |
+| Bauen, Signieren, Hilfsskripte | `bauen.py`, `symbol-erzeugen.py` |
 
 Die Oberfläche spricht nur über eine feste Liste von Aktionen mit dem Programm. Fremde Seiten öffnen sich im normalen Browser und
 nur über `https`.
